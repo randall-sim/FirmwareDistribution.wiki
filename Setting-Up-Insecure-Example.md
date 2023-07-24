@@ -3,7 +3,7 @@ from [This Video](https://www.youtube.com/watch?v=jNR9Q5Rl4yQ)
 ## Step 1: Compile Firmware
 
 ```shell
-cd firware
+cd firmware
 make
 
 # CD into the firmware and run the make command
