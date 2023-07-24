@@ -1,2 +1,3 @@
-Welcome to the FirmwareDistribution wiki!
-Here's how to get the barebones insecure example set up
+# Welcome to the FirmwareDistribution wiki!
+
+[Setting up insecure example](https://github.com/GandyT/FirmwareDistribution/wiki/Setting-Up-Insecure-Example)
